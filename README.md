@@ -45,3 +45,9 @@ My audit experience covers lending markets, stablecoins, yield vaults, staking, 
 - **Term Finance – Yearn V3 Vault**: Yearn vault and repo strategy. _(Report is private)_
 - [**Sickle**](https://reports.yaudit.dev/2024-06-Sickle-4): Lending, flash loans, and multisig.
 - **Multiplier Technologies – Lending Base Layer** · [Recheck](https://reports.yaudit.dev/2024-06-Multiplier-Technologies-Recheck): Modular lending and vault accounting. _(Report is private)_
+
+## 🏆 CTFs
+
+- [**Secureum Vyper CTF**](https://github.com/fedebianu/secureum-vyper-ctf) (2024): Top 3 and best write-up award: [post](https://x.com/fedebianu/status/1774059518806147244). Invited among the top 16 of RACE-26, I designed the SNAKE Presale challenge.
+- **Tenderly CTF** at Devconnect Istanbul (2023): 2nd place, in a team with cmichel, HickupH, J4X and shunduquar: [post](https://x.com/TenderlyApp/status/1725520044317082104).
+- [**Secureum A-MAZE-X Paris**](https://github.com/fedebianu/AMAZEX-DSS-PARIS) (2023, DeFi Security Summit): honorable mention: [post](https://x.com/TheSecureum/status/1685169742292934656). Found a bug in challenge 4, which was removed from the CTF: [post](https://x.com/patrickd_de/status/1682513659258368002).
