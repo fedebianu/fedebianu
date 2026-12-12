@@ -36,11 +36,11 @@ My audit experience covers lending markets, stablecoins, yield vaults, staking, 
 - [**Beefy – Sonic**](https://reports.yaudit.dev/2025-03-Beefy-Sonic): Sonic liquid staking.
 - [**Flower**](https://reports.yaudit.dev/2024-10-Flower): Synthetic assets for Euler vaults.
 - **Octant – V2 Core**: Yield donation vaults. _(Report is private)_
-- [**Royco / Boyco – CCDM Merkle Vault**](https://reports.yaudit.dev/2025-01-Royco-CCDM-MerkleVault): Merkle-based cross-chain deposits.
+- [**Royco (Boyco) – CCDM Merkle Vault**](https://reports.yaudit.dev/2025-01-Royco-CCDM-MerkleVault): Merkle-based cross-chain deposits.
 
 ### 2024
 
-- [**Royco – Cross-Chain Deposit Module**](https://reports.yaudit.dev/2025-01-Royco-CCDM): Cross-chain deposit campaigns.
+- [**Royco (Boyco) – Cross-Chain Deposit Module**](https://reports.yaudit.dev/2025-01-Royco-CCDM): Cross-chain deposit campaigns.
 - [**Superform – Router Plus and SuperVaults**](https://reports.yaudit.dev/2024-10-Superform): Vault strategies and rebalancing.
 - [**Goldilocks**](https://reports.yaudit.dev/2024-08-Goldilocks): AMM, NFT lending, and yield tokenization.
 - **Term Finance – Yearn V3 Vault**: Yearn vault and repo strategy. _(Report is private)_
