@@ -23,6 +23,7 @@ My audit experience covers lending markets, stablecoins, yield vaults, staking, 
 
 ### 2025
 
+- [**Breath of Estova – Fund Transfer Vault**](https://github.com/zenith-security/reports/blob/main/reports/Breath%20of%20Estova%20-%20Zenith%20Audit%20Report.pdf): Native deposit vault forwarding funds to an admin.
 - [**3Jane – Money Market**](https://reports.yaudit.dev/2025-10-3jane): Unsecured lending on Morpho Blue.
 - [**Goldilocks – Goldilend**](https://reports.yaudit.dev/2025-09-Goldilocks-goldilend) · [Update](https://reports.yaudit.dev/2025-11-goldilocks): NFT-backed lending.
 - **Asymmetry – USDaf Flash Zapper**: Flash loan-powered leverage. _(Report is private)_
@@ -34,8 +35,11 @@ My audit experience covers lending markets, stablecoins, yield vaults, staking, 
 - [**HAI – Pessimistic Velodrome LP Oracle**](https://reports.yaudit.dev/2025-05-HAI-Oracle): LP token and vault pricing.
 - [**Goldilocks – Goldivault4626**](https://reports.yaudit.dev/2025-03-Goldilocks-ivault4626): Vault yield tokenization.
 - [**Beefy – Sonic**](https://reports.yaudit.dev/2025-03-Beefy-Sonic): Sonic liquid staking.
+- [**PoolTogether – Prize Pool TWAB Rewards**](https://github.com/zenith-security/reports/blob/main/reports/Pooltogether%20-%20Zenith%20Audit%20Report%20%28March%29.pdf): Epoch-based reward promotions for prize vaults.
+- **Gondi** _(Report is private)_
 - [**Flower**](https://reports.yaudit.dev/2024-10-Flower): Synthetic assets for Euler vaults.
 - **Octant – V2 Core**: Yield donation vaults. _(Report is private)_
+- **Holograph** _(Report is private)_
 - [**Royco (Boyco) – CCDM Merkle Vault**](https://reports.yaudit.dev/2025-01-Royco-CCDM-MerkleVault): Merkle-based cross-chain deposits.
 
 ### 2024
