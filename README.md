@@ -36,10 +36,10 @@ My audit experience covers lending markets, stablecoins, yield vaults, staking, 
 - [**Goldilocks – Goldivault4626**](https://reports.yaudit.dev/2025-03-Goldilocks-ivault4626): Vault yield tokenization.
 - [**Beefy – Sonic**](https://reports.yaudit.dev/2025-03-Beefy-Sonic): Sonic liquid staking.
 - [**PoolTogether – Prize Pool TWAB Rewards**](https://github.com/zenith-security/reports/blob/main/reports/Pooltogether%20-%20Zenith%20Audit%20Report%20%28March%29.pdf): Epoch-based reward promotions for prize vaults.
-- **Gondi** _(Report is private)_
+- **Gondi – Managed Pool Offer Handler**: NFT loan terms set by pool managers within timelocked limits. _(Report is private)_
 - [**Flower**](https://reports.yaudit.dev/2024-10-Flower): Synthetic assets for Euler vaults.
 - **Octant – V2 Core**: Yield donation vaults. _(Report is private)_
-- **Holograph** _(Report is private)_
+- **Holograph – GAINS Token**: Omnichain token and HLG-to-GAINS migration. _(Report is private)_
 - [**Royco (Boyco) – CCDM Merkle Vault**](https://reports.yaudit.dev/2025-01-Royco-CCDM-MerkleVault): Merkle-based cross-chain deposits.
 
 ### 2024
